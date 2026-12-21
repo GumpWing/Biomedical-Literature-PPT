@@ -1,0 +1,19 @@
+{
+  "name": "dsh-biomedical-literature-ppt",
+  "version": "1.0.0",
+  "description": "Biomedical-Literature-PPT: evidence-led biomedical journal club slides with on-demand skills, provenance checks and a global profile toggle",
+  "keywords": ["deepseek-harness", "skill", "biomedical", "literature-review", "slides", "pptx"],
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": ["index.mjs", "cordis.patch.yml", "skills", "locale", "README.md", "LICENSE"],
+  "engines": {"node": ">=24", "dsh": "0.2.2-rc.1"},
+  "peerDependencies": {"@deepseek-ai/dsh-skill-filesystem": "0.2.2-rc.1"},
+  "peerDependenciesMeta": {"@deepseek-ai/dsh-skill-filesystem": {"optional": true}},
+  "dsh": {"manifestVersion": 1, "bundle": {"patch": "./cordis.patch.yml"}},
+  "license": "MIT"
+}

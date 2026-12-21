@@ -1,0 +1,19 @@
+{
+  "scientific_review": false,
+  "visual_review": false,
+  "reviewed_slides": [],
+  "review_notes": {
+    "review_date": "",
+    "source_version": "",
+    "scientific_checklist": [
+      "每张上屏panel的原文、比较、方向、体系、n、P值核对",
+      "原始主图/ED完整清单与裁切四边信息核对",
+      "无图结果/阴性结果/冲突/未取得补件已透明记录"
+    ],
+    "render_backend": "",
+    "rendered_pptx": "",
+    "visual_findings": [],
+    "remaining_issues": []
+  },
+  "warning": "这是未完成的空模板。只有真实完成原文核对及最终PPTX逐页渲染目检后，才可填true及完整reviewed_slides；程序不能替代人工事实和视觉审查。"
+}
